@@ -1,0 +1,27 @@
+{
+  "name": "eventnavigator",
+  "version": "1.0.0",
+  "description": "EventNavigator — Complete Full-Stack Academic Event Discovery and Management Platform",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "seed": "npm --prefix backend run seed",
+    "test:workflows": "cd backend && node scripts/verify-workflows.js",
+    "start:backend": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend run dev",
+    "start:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  },
+  "keywords": [
+    "academic-events",
+    "mern",
+    "mongodb",
+    "express",
+    "react",
+    "nodejs",
+    "hackathons",
+    "symposiums",
+    "conferences"
+  ],
+  "author": "Google DeepMind Engineer",
+  "license": "MIT"
+}
